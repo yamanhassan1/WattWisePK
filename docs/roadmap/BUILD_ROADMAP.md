@@ -3,7 +3,7 @@
 Each checkbox is a separate vibe-coding task. Do not ask the agent to implement an entire phase in one prompt.
 
 ## Phase 0 — Documentation/repository
-- [ ] P0.1 Create repository and default branch.
+- [x] P0.1 Create repository and default branch.
 - [ ] P0.2 Add docs pack and AGENTS.md.
 - [ ] P0.3 Pin Node version and package manager.
 - [ ] P0.4 Add root lint/typecheck/test/build scripts.
