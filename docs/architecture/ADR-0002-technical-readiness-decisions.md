@@ -64,8 +64,8 @@ Energy vs. Scenario responsibility clarified:
 
 ### D9 — Monorepo and toolchain (resolved — initial values pending owner finalization)
 
-- pnpm workspace; `apps/web`, `apps/gateway`, `services/*`, `packages/shared-types`.
-- Node.js 20 LTS, TypeScript 5.x, pnpm 9.x, React 19, Vite, Express, MongoDB/Mongoose, RabbitMQ.
+- npm workspaces; `apps/web`, `apps/gateway`, `services/*`, `packages/shared-types`.
+- Node.js 24 LTS, TypeScript 5.x, npm 12.2.0, React 19, Vite, Express, MongoDB/Mongoose, RabbitMQ.
 
 ## Consequences
 

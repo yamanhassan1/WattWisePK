@@ -1,0 +1,20 @@
+{
+  "name": "wattwise-pk",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "npm@12.2.0",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces",
+    "build": "npm run build --workspaces"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

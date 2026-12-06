@@ -4,17 +4,17 @@ Each checkbox is a separate vibe-coding task. Do not ask the agent to implement 
 
 ## Phase 0 — Documentation/repository
 - [x] P0.1 Create repository and default branch.
-- [ ] P0.2 Add docs pack and AGENTS.md.
-- [ ] P0.3 Pin Node version and package manager.
-- [ ] P0.4 Add root lint/typecheck/test/build scripts.
+- [x] P0.2 Add docs pack and AGENTS.md.
+- [x] P0.3 Pin Node version and package manager.
+- [x] P0.4 Add root lint/typecheck/test/build scripts.
 Gate: repo conventions and agent instructions are clear.
 
 ## Phase 1 — Monorepo skeleton
-- [ ] P1.1 Create apps/web (React + TS + Vite).
-- [ ] P1.2 Create apps/gateway (Express + TS).
-- [ ] P1.3 Create Auth, Project, Appliance, Energy, Scenario, Report skeletons.
-- [ ] P1.4 Add shared-types package for contracts only.
-- [ ] P1.5 Add health endpoints to all services.
+- [x] P1.1 Create apps/web (React + TS + Vite).
+- [x] P1.2 Create apps/gateway (Express + TS).
+- [x] P1.3 Create Auth, Project, Appliance, Energy, Scenario, Report skeletons.
+- [x] P1.4 Add shared-types package for contracts only.
+- [x] P1.5 Add health endpoints to all services.
 - [ ] P1.6 Add request IDs, structured logs and standard error envelope.
 - [ ] P1.7 Add environment validation.
 Gate: all packages start and health endpoints respond.

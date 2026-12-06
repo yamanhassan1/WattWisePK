@@ -1,6 +1,4 @@
-# WattWise PK — Vibe-Coding Documentation Pack
-
-Read `AGENTS.md` first, then `docs/roadmap/BUILD_ROADMAP.md`.
+# WattWise PK
 
 ## What WattWise PK is
 
@@ -41,6 +39,16 @@ Browser -> API Gateway -> Auth, Project, Appliance, Energy, Scenario, Report ser
 ## Development conventions
 
 Defined in `AGENTS.md`: browser calls only the API Gateway; gateway verifies tokens; services enforce ownership; per-service database ownership; REST sync / RabbitMQ async; Energy Service owns calculations; failures return clear errors; TypeScript; validate inputs; pure deterministic energy calculations; idempotent RabbitMQ consumers; no fake success flows; UI loading/empty/error/success states; metres/world units for floor-plan coordinates; no changes to approved decisions without a decision request.
+
+## Development environment (Windows 11)
+
+- Node.js version is pinned in `.nvmrc` (`24.19.0`).
+- npm version is pinned via the root `package.json` `packageManager` field (`npm@12.2.0`).
+- Commands:
+  - Check Node version: `node -v`
+  - Check npm version: `npm --version`
+  - Install dependencies: `npm install`
+  - Run project scripts: `npm run <script>`
 
 ## Current project status
 

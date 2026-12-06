@@ -19,6 +19,6 @@ Resolved before implementation; full record in docs/architecture/ADR-0002-techni
 6. Report storage and download security specified.
 7. Initial rate limits, timeouts, CORS policy and security headers specified.
 8. Billing period default documented: periodDays defaults to 30.
-9. Monorepo/toolchain initial decisions recorded (pnpm workspace; Node.js 20 LTS; TypeScript 5.x).
+9. Monorepo/toolchain initial decisions recorded (npm workspaces; Node.js 24 LTS; TypeScript 5.x).
 
 Any change to these decisions requires explicit human approval and documentation.
